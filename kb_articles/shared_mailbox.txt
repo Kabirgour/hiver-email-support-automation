@@ -1,0 +1,60 @@
+Shared Mailbox Access and Permissions in Hiver
+
+Shared mailboxes allow multiple team members to access and manage a common email address. This guide covers setup and troubleshooting.
+
+What is a Shared Mailbox?
+A shared mailbox is a collaborative inbox that multiple agents can access to handle customer emails together.
+
+Setting Up Shared Mailbox Access:
+
+1. Adding a Shared Mailbox:
+   - Admin navigates to Settings > Mailboxes
+   - Click "Add Shared Mailbox"
+   - Enter the shared email address
+   - Authorize access through OAuth
+
+2. Granting User Permissions:
+   - Go to Settings > Team Members
+   - Select the user who needs access
+   - Click "Mailbox Access"
+   - Choose which shared mailboxes they can access
+   - Set permission level (View, Reply, Manage)
+
+3. Permission Levels:
+   - View Only: Can read emails but not reply
+   - Reply: Can read and respond to emails
+   - Manage: Full access including settings
+   - Admin: Complete control including user management
+
+Troubleshooting Access Issues:
+
+1. "Permission Denied" Error:
+   - User may not have access to the shared mailbox
+   - Admin needs to grant access in Team Settings
+   - Check if user's role allows shared mailbox access
+   - Verify mailbox is properly connected
+
+2. Authorization Issues:
+   - Re-authorize the shared mailbox connection
+   - Check Google Workspace or Microsoft 365 permissions
+   - Ensure delegated access is granted at email provider level
+   - Verify OAuth tokens haven't expired
+
+3. Mailbox Not Visible:
+   - User may need to refresh browser
+   - Check if mailbox is archived or disabled
+   - Verify user is assigned to correct team
+   - Ensure mailbox sync is not paused
+
+4. Can't Send from Shared Mailbox:
+   - Verify "Send As" permission in email provider
+   - Check if user has Reply/Manage permission
+   - Re-authorize mailbox connection
+   - Contact admin to grant proper permissions
+
+Best Practices:
+- Regularly audit who has access to shared mailboxes
+- Use appropriate permission levels (principle of least privilege)
+- Document which team members need access to which mailboxes
+- Remove access when team members change roles
+- Use tags and assignments to organize work in shared mailboxes

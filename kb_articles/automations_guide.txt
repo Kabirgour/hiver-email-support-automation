@@ -1,0 +1,45 @@
+How to Configure Automations in Hiver
+
+Hiver's automation feature allows you to automate repetitive tasks and streamline your workflow. Here's how to set up automations:
+
+1. Access Automations:
+   - Navigate to Settings > Automations in your Hiver dashboard
+   - Click on "Create New Automation" button
+
+2. Define Trigger Conditions:
+   - Choose when the automation should run (e.g., when email arrives, when tag is added)
+   - Set specific conditions like sender, subject keywords, or customer tier
+   - You can combine multiple conditions using AND/OR logic
+
+3. Configure Actions:
+   - Select what actions to perform (e.g., assign to agent, add tag, set SLA)
+   - Auto-assign emails based on subject line, sender, or other criteria
+   - Automatically mark emails as pending or resolved
+   - Create tasks for specific email types
+
+4. Set Priority and Order:
+   - Automations run in order of priority (1 being highest)
+   - Ensure your most important rules have higher priority
+
+5. Test Your Automation:
+   - Use the "Test" button to verify automation works correctly
+   - Send a test email that matches your criteria
+   - Check if the expected actions are performed
+
+6. Common Automation Use Cases:
+   - Auto-assign refund emails to billing team
+   - Tag VIP customer emails automatically
+   - Set SLA targets based on email type
+   - Create tasks for escalation emails
+
+7. Troubleshooting:
+   - If automation isn't working, check condition matching
+   - Verify that automation is enabled and not paused
+   - Check automation logs for error messages
+   - Ensure no conflicting automations exist
+
+Best Practices:
+- Keep automation rules simple and focused
+- Test thoroughly before enabling
+- Document your automation logic
+- Review and update automations regularly

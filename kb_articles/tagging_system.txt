@@ -1,0 +1,78 @@
+Email Tagging System in Hiver
+
+Tags help organize and categorize emails for better tracking and reporting. This guide explains Hiver's tagging system.
+
+What are Tags?
+Tags are labels you apply to emails to categorize them by topic, priority, department, or any custom criteria.
+
+Creating and Managing Tags:
+
+1. Create New Tags:
+   - Go to Settings > Tags
+   - Click "Create New Tag"
+   - Enter tag name and choose color
+   - Optionally set tag visibility (all users vs specific teams)
+
+2. Tag Hierarchy:
+   - Create parent tags and sub-tags
+   - Example: "Billing" (parent) > "Invoice" (sub-tag)
+   - Helps organize related categories
+
+3. Applying Tags:
+   - Manual: Click tag icon on email and select tags
+   - Automatic: Use automations to tag emails based on rules
+   - Bulk: Select multiple emails and apply tags at once
+
+Tag Suggestions and AI:
+
+Hiver can suggest relevant tags based on:
+- Email subject and body content
+- Historical tagging patterns
+- Customer-specific tag usage
+- Keyword matching
+
+Customer-Specific Tagging:
+- Each customer account has its own tag set
+- Tags from Customer A don't appear for Customer B
+- Ensures data isolation and relevance
+- Tag suggestions are trained per customer
+
+Troubleshooting Tag Issues:
+
+1. Tags Not Appearing:
+   - Check if tags are created for your customer account
+   - Verify tag visibility settings
+   - Ensure you have permission to view tags
+   - Refresh the page
+
+2. Tag Suggestions Incorrect:
+   - AI model needs more training data
+   - Add manual tags to improve suggestions
+   - Report incorrect suggestions to retrain model
+   - Check for anti-patterns (misleading keywords)
+
+3. Tags Not Saving:
+   - Browser refresh may be required
+   - Check network connectivity
+   - Verify you have edit permissions
+   - Clear browser cache
+
+4. Automation Tag Not Applied:
+   - Verify automation rule is enabled
+   - Check if email matches tag criteria
+   - Review automation logs for errors
+   - Ensure tag still exists (not deleted)
+
+Using Tags for Analytics:
+- Filter emails by tags in Analytics
+- Track volume by category
+- Measure resolution time per tag
+- Identify trending issues
+
+Tag Best Practices:
+- Keep tag names clear and descriptive
+- Use consistent naming conventions
+- Don't create too many similar tags
+- Regularly review and merge duplicate tags
+- Train your team on tag usage guidelines
+- Use automations for consistent tagging

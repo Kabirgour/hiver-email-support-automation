@@ -1,0 +1,62 @@
+Understanding CSAT in Hiver
+
+CSAT (Customer Satisfaction) scores help you measure customer happiness with your support team. Here's everything you need to know about CSAT in Hiver:
+
+What is CSAT?
+CSAT measures customer satisfaction through post-interaction surveys, typically asking "How satisfied were you with our support?"
+
+Setting Up CSAT:
+1. Enable CSAT in Settings > Analytics > CSAT
+2. Customize your survey question and rating scale
+3. Choose when to send surveys (after email resolution, after specific time, etc.)
+4. Customize the survey email template
+
+CSAT Survey Configuration:
+- Choose rating scale (1-5 stars, thumbs up/down, etc.)
+- Add optional comment field for feedback
+- Set survey expiry time (how long link remains active)
+- Configure survey frequency per customer
+
+Why CSAT May Not Appear:
+
+1. CSAT Not Enabled:
+   - Check Settings > Analytics > CSAT is turned ON
+   - Verify CSAT is enabled for specific mailboxes
+
+2. Survey Not Sent:
+   - Emails must be marked as "Resolved" to trigger survey
+   - Check if email meets survey sending criteria
+   - Verify customer email is valid
+
+3. Dashboard Display Issues:
+   - CSAT scores may take a few minutes to update
+   - Check date range filter in Analytics dashboard
+   - Ensure you have sufficient responses for statistics
+
+4. Survey Delivery Problems:
+   - Survey emails might be in customer's spam folder
+   - Verify email template is correctly configured
+   - Check if customer has unsubscribed from surveys
+
+5. Data Sync Delays:
+   - CSAT statistics update periodically (every 15-30 minutes)
+   - Recent responses might not show immediately
+   - Try refreshing the dashboard
+
+Viewing CSAT Reports:
+- Navigate to Analytics > CSAT to view scores
+- Filter by date range, agent, or mailbox
+- Export CSAT data for external analysis
+- View individual customer responses and comments
+
+Troubleshooting CSAT Issues:
+- Check CSAT configuration in settings
+- Verify resolved emails are triggering surveys
+- Look for error messages in activity logs
+- Contact support if scores stopped calculating
+
+CSAT Best Practices:
+- Send surveys only for resolved conversations
+- Don't over-survey the same customer
+- Act on negative feedback promptly
+- Use CSAT data to improve team performance

@@ -1,0 +1,72 @@
+SLA Configuration Guide for Hiver
+
+Service Level Agreements (SLAs) help you track response and resolution times for customer emails. This guide covers everything about SLA setup in Hiver.
+
+What are SLAs?
+SLAs define target timeframes for:
+- First response time (how quickly you reply)
+- Resolution time (how quickly you resolve issues)
+
+Setting Up SLAs:
+
+1. Navigate to SLA Settings:
+   - Go to Settings > SLAs
+   - Click "Create New SLA"
+
+2. Define SLA Rules:
+   - Set target response time (e.g., 2 hours)
+   - Set target resolution time (e.g., 24 hours)
+   - Choose business hours vs 24/7 calculation
+
+3. Configure Business Hours:
+   - Define working hours (e.g., 9 AM - 6 PM)
+   - Set working days (exclude weekends/holidays)
+   - SLA timers pause outside business hours
+
+4. Apply SLAs to Different Email Types:
+   - Create different SLAs for customer tiers (VIP, Standard, etc.)
+   - Set stricter SLAs for urgent issues
+   - Apply SLAs based on tags, subjects, or senders
+
+5. SLA Priority Levels:
+   - Critical: 1 hour response, 4 hours resolution
+   - High: 2 hours response, 8 hours resolution
+   - Medium: 4 hours response, 24 hours resolution
+   - Low: 8 hours response, 48 hours resolution
+
+Monitoring SLAs:
+- View SLA status on each email (On track, At risk, Breached)
+- Use Analytics dashboard to see SLA performance
+- Set up notifications for SLA breaches
+- Generate SLA reports for team performance
+
+Common SLA Issues:
+
+1. SLA Not Applying:
+   - Check if email matches SLA rule conditions
+   - Verify SLA is enabled and not paused
+   - Ensure no conflicting SLA rules
+   - Check rule priority order
+
+2. Incorrect SLA Calculation:
+   - Verify business hours configuration
+   - Check timezone settings
+   - Ensure holidays are properly configured
+
+3. SLA Breach Notifications Not Received:
+   - Check notification settings
+   - Verify email addresses for alerts
+   - Check spam/junk folders
+
+Auto-Close Based on SLA:
+- Configure emails to auto-close after SLA deadline
+- Set grace period before auto-closing
+- Exclude specific tags from auto-close
+- Notify agents before auto-closing
+
+Best Practices:
+- Set realistic SLA targets based on team capacity
+- Review SLA performance regularly
+- Adjust targets based on customer tier
+- Use SLA data to identify training needs
+- Monitor breach patterns to optimize workflows

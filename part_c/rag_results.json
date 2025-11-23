@@ -1,0 +1,86 @@
+{
+  "query_1": {
+    "question": "How do I configure automations in Hiver?",
+    "answer": "Based on the knowledge base:\n\nFrom 'How to Configure Automations in Hiver':\n\u2022 [Source 1: How to Configure Automations in Hiver]\nHow to Configure Automations in Hiver\n\nHiver's automation feature allows you to automate repetitive tasks and streamline your workflow.\n\u2022 Here's how to set up automations:\n\n1.\n\u2022 Troubleshooting:\n   - If automation isn't working, check condition matching\n   - Verify that automation is enabled and not paused\n   - Check automation logs for error messages\n   - Ensure no conflicting automations exist\n\nBest Practices:\n- Keep automation rules simple and focused\n- Test thoroughly before enabling\n- Document your automation logic\n- Review and update automations regularly\n\n\n[Source 2: Email Tagging System in Hiver]\nEmail Tagging System in Hiver\n\nTags help organize and categorize emails for better tracking and reporting.\n\nFrom 'Email Tagging System in Hiver':\n\u2022 [Source 1: How to Configure Automations in Hiver]\nHow to Configure Automations in Hiver\n\nHiver's automation feature allows you to automate repetitive tasks and streamline your workflow.\n\u2022 Here's how to set up automations:\n\n1.\n\u2022 Troubleshooting:\n   - If automation isn't working, check condition matching\n   - Verify that automation is enabled and not paused\n   - Check automation logs for error messages\n   - Ensure no conflicting automations exist\n\nBest Practices:\n- Keep automation rules simple and focused\n- Test thoroughly before enabling\n- Document your automation logic\n- Review and update automations regularly\n\n\n[Source 2: Email Tagging System in Hiver]\nEmail Tagging System in Hiver\n\nTags help organize and categorize emails for better tracking and reporting.",
+    "confidence": 1.0,
+    "sources": [
+      {
+        "title": "How to Configure Automations in Hiver",
+        "relevance_score": 0.7874054014215472,
+        "file": "..\\kb_articles\\automations_guide.txt"
+      },
+      {
+        "title": "Email Tagging System in Hiver",
+        "relevance_score": 0.5312465902086898,
+        "file": "..\\kb_articles\\tagging_system.txt"
+      },
+      {
+        "title": "SLA Configuration Guide for Hiver",
+        "relevance_score": 0.5065006339832774,
+        "file": "..\\kb_articles\\sla_configuration.txt"
+      }
+    ]
+  },
+  "query_2": {
+    "question": "Why is CSAT not appearing?",
+    "answer": "Based on the knowledge base:\n\nFrom 'Understanding CSAT in Hiver':\n\u2022 Customize the survey email template\n\nCSAT Survey Configuration:\n- Choose rating scale (1-5 stars, thumbs up/down, etc.)\n- Add optional comment field for feedback\n- Set survey expiry time (how long link remains active)\n- Configure survey frequency per customer\n\nWhy CSAT May Not Appear:\n\n1.\n\u2022 CSAT Not Enabled:\n   - Check Settings > Analytics > CSAT is turned ON\n   - Verify CSAT is enabled for specific mailboxes\n\n2.\n\u2022 Data Sync Delays:\n   - CSAT statistics update periodically (every 15-30 minutes)\n   - Recent responses might not show immediately\n   - Try refreshing the dashboard\n\nViewing CSAT Reports:\n- Navigate to Analytics > CSAT to view scores\n- Filter by date range, agent, or mailbox\n- Export CSAT data for external analysis\n- View individual customer responses and comments\n\nTroubleshooting CSAT Issues:\n- Check CSAT configuration in settings\n- Verify resolved emails are triggering surveys\n- Look for error messages in activity logs\n- Contact support if scores stopped calculating\n\nCSAT Best Practices:\n- Send surveys only for resolved conversations\n- Don't over-survey the same customer\n- Act on negative feedback promptly\n- Use CSAT data to improve team performance\n\n\n[Source 2: SLA Configuration Guide for Hiver]\nSLA Configuration Guide for Hiver\n\nService Level Agreements (SLAs) help you track response and resolution times for customer emails.\n\nFrom 'SLA Configuration Guide for Hiver':\n\u2022 Customize the survey email template\n\nCSAT Survey Configuration:\n- Choose rating scale (1-5 stars, thumbs up/down, etc.)\n- Add optional comment field for feedback\n- Set survey expiry time (how long link remains active)\n- Configure survey frequency per customer\n\nWhy CSAT May Not Appear:\n\n1.\n\u2022 CSAT Not Enabled:\n   - Check Settings > Analytics > CSAT is turned ON\n   - Verify CSAT is enabled for specific mailboxes\n\n2.\n\u2022 Data Sync Delays:\n   - CSAT statistics update periodically (every 15-30 minutes)\n   - Recent responses might not show immediately\n   - Try refreshing the dashboard\n\nViewing CSAT Reports:\n- Navigate to Analytics > CSAT to view scores\n- Filter by date range, agent, or mailbox\n- Export CSAT data for external analysis\n- View individual customer responses and comments\n\nTroubleshooting CSAT Issues:\n- Check CSAT configuration in settings\n- Verify resolved emails are triggering surveys\n- Look for error messages in activity logs\n- Contact support if scores stopped calculating\n\nCSAT Best Practices:\n- Send surveys only for resolved conversations\n- Don't over-survey the same customer\n- Act on negative feedback promptly\n- Use CSAT data to improve team performance\n\n\n[Source 2: SLA Configuration Guide for Hiver]\nSLA Configuration Guide for Hiver\n\nService Level Agreements (SLAs) help you track response and resolution times for customer emails.",
+    "confidence": 0.7,
+    "sources": [
+      {
+        "title": "Understanding CSAT in Hiver",
+        "relevance_score": 0.6324288435582265,
+        "file": "..\\kb_articles\\csat_setup.txt"
+      },
+      {
+        "title": "SLA Configuration Guide for Hiver",
+        "relevance_score": 0.2385906417372392,
+        "file": "..\\kb_articles\\sla_configuration.txt"
+      },
+      {
+        "title": "Email Tagging System in Hiver",
+        "relevance_score": 0.18520453641704615,
+        "file": "..\\kb_articles\\tagging_system.txt"
+      }
+    ]
+  },
+  "query_3": {
+    "question": "I'm getting permission denied errors for shared mailbox",
+    "answer": "Based on the knowledge base:\n\nFrom 'Shared Mailbox Access and Permissions in Hiver':\n\u2022 \"Permission Denied\" Error:\n   - User may not have access to the shared mailbox\n   - Admin needs to grant access in Team Settings\n   - Check if user's role allows shared mailbox access\n   - Verify mailbox is properly connected\n\n2.\n\u2022 Can't Send from Shared Mailbox:\n   - Verify \"Send As\" permission in email provider\n   - Check if user has Reply/Manage permission\n   - Re-authorize mailbox connection\n   - Contact admin to grant proper permissions\n\nBest Practices:\n- Regularly audit who has access to shared mailboxes\n- Use appropriate permission levels (principle of least privilege)\n- Document which team members need access to which mailboxes\n- Remove access when team members change roles\n- Use tags and assignments to organize work in shared mailboxes\n\n\n[Source 2: How to Configure Automations in Hiver]\nHow to Configure Automations in Hiver\n\nHiver's automation feature allows you to automate repetitive tasks and streamline your workflow.\n\u2022 Granting User Permissions:\n   - Go to Settings > Team Members\n   - Select the user who needs access\n   - Click \"Mailbox Access\"\n   - Choose which shared mailboxes they can access\n   - Set permission level (View, Reply, Manage)\n\n3.\n\nFrom 'How to Configure Automations in Hiver':\n\u2022 \"Permission Denied\" Error:\n   - User may not have access to the shared mailbox\n   - Admin needs to grant access in Team Settings\n   - Check if user's role allows shared mailbox access\n   - Verify mailbox is properly connected\n\n2.\n\u2022 Can't Send from Shared Mailbox:\n   - Verify \"Send As\" permission in email provider\n   - Check if user has Reply/Manage permission\n   - Re-authorize mailbox connection\n   - Contact admin to grant proper permissions\n\nBest Practices:\n- Regularly audit who has access to shared mailboxes\n- Use appropriate permission levels (principle of least privilege)\n- Document which team members need access to which mailboxes\n- Remove access when team members change roles\n- Use tags and assignments to organize work in shared mailboxes\n\n\n[Source 2: How to Configure Automations in Hiver]\nHow to Configure Automations in Hiver\n\nHiver's automation feature allows you to automate repetitive tasks and streamline your workflow.\n\u2022 Granting User Permissions:\n   - Go to Settings > Team Members\n   - Select the user who needs access\n   - Click \"Mailbox Access\"\n   - Choose which shared mailboxes they can access\n   - Set permission level (View, Reply, Manage)\n\n3.",
+    "confidence": 0.73,
+    "sources": [
+      {
+        "title": "Shared Mailbox Access and Permissions in Hiver",
+        "relevance_score": 0.5704742961306568,
+        "file": "..\\kb_articles\\shared_mailbox.txt"
+      },
+      {
+        "title": "How to Configure Automations in Hiver",
+        "relevance_score": 0.15977146011144164,
+        "file": "..\\kb_articles\\automations_guide.txt"
+      }
+    ]
+  },
+  "failure_case": {
+    "question": "How do I integrate Hiver with Salesforce?",
+    "answer": "Based on the knowledge base:\n\nFrom 'How to Configure Automations in Hiver':\n\u2022 [Source 1: How to Configure Automations in Hiver]\nHow to Configure Automations in Hiver\n\nHiver's automation feature allows you to automate repetitive tasks and streamline your workflow.\n\u2022 Here's how to set up automations:\n\n1.\n\u2022 Troubleshooting:\n   - If automation isn't working, check condition matching\n   - Verify that automation is enabled and not paused\n   - Check automation logs for error messages\n   - Ensure no conflicting automations exist\n\nBest Practices:\n- Keep automation rules simple and focused\n- Test thoroughly before enabling\n- Document your automation logic\n- Review and update automations regularly\n\n\n[Source 2: Email Tagging System in Hiver]\nEmail Tagging System in Hiver\n\nTags help organize and categorize emails for better tracking and reporting.\n\nFrom 'Email Tagging System in Hiver':\n\u2022 [Source 1: How to Configure Automations in Hiver]\nHow to Configure Automations in Hiver\n\nHiver's automation feature allows you to automate repetitive tasks and streamline your workflow.\n\u2022 Here's how to set up automations:\n\n1.\n\u2022 Troubleshooting:\n   - If automation isn't working, check condition matching\n   - Verify that automation is enabled and not paused\n   - Check automation logs for error messages\n   - Ensure no conflicting automations exist\n\nBest Practices:\n- Keep automation rules simple and focused\n- Test thoroughly before enabling\n- Document your automation logic\n- Review and update automations regularly\n\n\n[Source 2: Email Tagging System in Hiver]\nEmail Tagging System in Hiver\n\nTags help organize and categorize emails for better tracking and reporting.",
+    "confidence": 0.95,
+    "sources": [
+      {
+        "title": "How to Configure Automations in Hiver",
+        "relevance_score": 0.5277979311745703,
+        "file": "..\\kb_articles\\automations_guide.txt"
+      },
+      {
+        "title": "Email Tagging System in Hiver",
+        "relevance_score": 0.46121222760514796,
+        "file": "..\\kb_articles\\tagging_system.txt"
+      },
+      {
+        "title": "SLA Configuration Guide for Hiver",
+        "relevance_score": 0.43660099952791503,
+        "file": "..\\kb_articles\\sla_configuration.txt"
+      }
+    ],
+    "debugging_notes": "Low relevance indicates missing KB content for this topic"
+  }
+}
